@@ -1,0 +1,106 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+!frontend/dist/
+!frontend/dist/**
+node_modules/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# VS Code
+.vscode/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# PyCharm
+.idea/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Data
+*.sqlite3
+*.db
+*.log
+*.bak
+*.tmp
+
+# Video and media
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# User data
+/data_collection/
+
+# Executables
+*.exe
+*.dll
+*.pyd
+*.manifest
+*.zip
+*.dat
+
+# Misc
+*.swp
+*.swo
+
+# Ignore test outputs
+/test/
+/.pad-test-deps/
+/.pad-preview/

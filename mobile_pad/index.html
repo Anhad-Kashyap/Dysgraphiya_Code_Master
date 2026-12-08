@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Handwriting Quest · Game 6</title><link rel="stylesheet" href="/pad.css"><script defer src="/pad.js"></script></head>
+<body><main>
+<header><span class="badge">✎</span><div><p class="eyebrow">DYSGRAPHIA DETECTION SUITE</p><h1>Handwriting Quest</h1></div><span id="connection" role="status">Connecting…</span></header>
+<section id="waiting" class="intro"><h2>Your tablet is ready.</h2><p>Launch <strong>Game 6: Handwriting Quest</strong> on the laptop. The words and writing space will appear here.</p></section>
+<section id="workspace" hidden>
+<div class="word-prompt"><div><span id="word-number">WORD 1 OF 4</span><h2>Copy: <strong id="word"></strong></h2></div><p>Write the word below.<br>Take your time.</p></div>
+<div class="toolbar"><label><input id="pen-only" type="checkbox"> Stylus only <small>(ignore fingers)</small></label><span id="input-type">Input: waiting</span><button id="clear" disabled>Clear this word</button></div>
+<div class="paper"><canvas id="paper" width="1200" height="400" aria-label="Write the given word using your finger or stylus"></canvas></div>
+<div class="word-nav"><button id="previous">Previous word</button><span id="progress"></span><button id="next">Next word</button></div>
+</section>
+<div class="sync-row"><span id="sync" aria-live="polite">Pairing with the laptop…</span><span id="count">0 strokes</span></div><p id="notice" role="status">Keep this page open while connected.</p>
+<footer id="writing-actions"><button id="backup" class="secondary">Download stroke backup</button><button id="finish" disabled>Finish &amp; save page</button></footer>
+<section id="result" hidden><h2>Your review page is saved</h2><p>Given words and handwriting are kept together for your reviewer. No diagnosis has been assigned.</p><img id="result-image" alt="Full page of word prompts and handwriting"><div class="result-actions"><button id="download">Download page image</button><button id="share" class="secondary">Share image via WhatsApp</button></div><p id="share-note" role="status"></p><a id="whatsapp" href="https://wa.me/" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp, choose a recipient, and attach the downloaded PNG</a></section>
+<p class="footnote">Same Wi-Fi or laptop hotspot. Pressure and tilt depend on your device. This activity saves a review sample, not a diagnosis.</p>
+</main></body></html>

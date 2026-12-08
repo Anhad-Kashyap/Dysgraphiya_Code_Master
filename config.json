@@ -1,0 +1,112 @@
+{
+  "application": {
+    "title": "Disgraphia Detection Suite",
+    "version": "1.0.0",
+    "window_size": [800, 600]
+  },
+  
+  "game1_character_drawing": {
+    "letter_duration": 10,
+    "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+    "draw_color": [0, 0, 0],
+    "draw_thickness": 5,
+    "smoothness_threshold": 0.5,
+    "completion_threshold": 0.3,
+    "font_scale_letter": 10,
+    "font_scale_timer": 2,
+    "font_scale_feedback": 1
+  },
+  
+  "game2_action_mirroring": {
+    "record_duration": 15,
+    "lag_buffer_seconds": 5.0,
+    "lag_update_interval": 1.0,
+    "min_lag_buffer_frames": 150,
+    "accuracy_threshold_good": 0.3,
+    "accuracy_threshold_poor": 0.8,
+    "pose_min_detect_conf": 0.7,
+    "pose_min_track_conf": 0.7
+  },
+  
+  "game3_posture_alphabet": {
+    "letter_duration": 8,
+    "response_window": 2.0,
+    "jump_threshold": 0.40,
+    "crouch_threshold": 0.60,
+    "stability_threshold": 0.02,
+    "reaction_time_excellent": 1.0,
+    "reaction_time_good": 2.0,
+    "letter_sequence": [
+      {"letter": "T", "posture": "jump"},
+      {"letter": "A", "posture": "stand"},
+      {"letter": "G", "posture": "crouch"},
+      {"letter": "L", "posture": "jump"},
+      {"letter": "C", "posture": "stand"},
+      {"letter": "Y", "posture": "crouch"},
+      {"letter": "H", "posture": "jump"},
+      {"letter": "O", "posture": "stand"},
+      {"letter": "U", "posture": "crouch"},
+      {"letter": "B", "posture": "jump"},
+      {"letter": "E", "posture": "stand"},
+      {"letter": "I", "posture": "crouch"},
+      {"letter": "N", "posture": "jump"},
+      {"letter": "R", "posture": "stand"},
+      {"letter": "S", "posture": "crouch"},
+      {"letter": "D", "posture": "jump"},
+      {"letter": "M", "posture": "stand"},
+      {"letter": "P", "posture": "crouch"}
+    ]
+  },
+
+  "game4_letter_blaster": {
+    "rounds": 12,
+    "letters": ["b", "d", "p", "q"],
+    "maximum_attempts": 3,
+    "target_radius": 52,
+    "target_speed_min": 45,
+    "target_speed_max": 85,
+    "pinch_on_ratio": 0.34,
+    "pinch_off_ratio": 0.46,
+    "input_mode": "auto"
+  },
+  
+  "data_collection": {
+    "base_directory": "data_collection",
+    "auto_save_interval": 30,
+    "compress_old_data": false,
+    "max_sessions_per_user": 50
+  },
+  
+  "analysis": {
+    "risk_thresholds": {
+      "drawing_smoothness_min": 0.3,
+      "completion_time_max": 8.0,
+      "completion_time_std_max": 5.0,
+      "accuracy_max": 0.8,
+      "lag_max": 2.0,
+      "postural_accuracy_min": 60,
+      "reaction_time_max": 3.0
+    },
+    "visualization": {
+      "dpi": 300,
+      "figure_size": [12, 8],
+      "color_palette": "husl",
+      "style": "seaborn-v0_8"
+    }
+  },
+  
+  "camera": {
+    "default_index": 0,
+    "backup_indices": [1, 2],
+    "frame_width": 640,
+    "frame_height": 480,
+    "fps": 30
+  },
+  
+  "accessibility": {
+    "font_scaling": 1.0,
+    "high_contrast_mode": false,
+    "reduced_motion": false,
+    "large_buttons": false
+  }
+} 
